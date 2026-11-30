@@ -1,0 +1,204 @@
+{
+  "title": "Source-Aware Crop Enrichment and Boundary Continuity–Fidelity Trade-Offs in Balinese Endek Text-to-Image Synthesis",
+  "manuscript_version": "2026-11-30 V3.7 Final Revised",
+  "source_docx_filename": "EndekGAN_IEEE_Access_V37_Final_Revised_20261130.docx",
+  "source_docx_sha256": "dabf8d6833afebbfdeb9bdb5df681d630568743d58895a30e856ef780c89c884",
+  "note": "Byte-for-byte embedded figure assets; no resampling. Figure 1 is a limited montage already publicly shown; permissions remain unresolved. Figures 3–5 are updated schematics; figures 6–13 retain existing experimental evidence.",
+  "figures": [
+    {
+      "figure": 1,
+      "file": "Fig_01_Endek_T2I.png",
+      "width": 740,
+      "height": 645,
+      "format": "PNG",
+      "embedded_dpi": [
+        219.9894,
+        219.9894
+      ],
+      "bytes": 929522,
+      "sha256": "29783dbca7ab1dd2987de29aae31c85b1f3ba9820069b8c63c549ba3b751aae3",
+      "source_part": "/word/media/image3.png",
+      "caption": "Representative preprocessed Arm B training images: three original-source-derived full-frame samples per category (flora, fauna, decorative, and geometric). None is GAN-generated."
+    },
+    {
+      "figure": 2,
+      "file": "Fig_02_Endek_T2I.png",
+      "width": 989,
+      "height": 645,
+      "format": "PNG",
+      "embedded_dpi": [
+        219.9894,
+        219.9894
+      ],
+      "bytes": 647005,
+      "sha256": "768a9839678efdafc7236a60ae2577886c0da63cd52aceb0d639f779a26b2717",
+      "source_part": "/word/media/image4.png",
+      "caption": "Source-aware data partitioning and preprocessing for the Arm A full-frame control and Arm B crop-enriched treatment."
+    },
+    {
+      "figure": 3,
+      "file": "Fig_03_Endek_T2I.png",
+      "width": 1266,
+      "height": 1199,
+      "format": "PNG",
+      "embedded_dpi": [
+        95.9866,
+        95.9866
+      ],
+      "bytes": 2051480,
+      "sha256": "5340e7311fb113a4563d8e7f0ffc1fdc9fe32660ffd17986fcb70e2e2cc32ad4",
+      "source_part": "/word/media/image5.png",
+      "caption": "Research framework integrating source-aware crop enrichment, the investigated Endek T2I method, controlled internal ablations, an adapted DF-GAN–MiniLM text-conditioned baseline [8], and the TiPGAN image-conditioned methodological reference [7]. The evaluation pathways address RQ1 and RQ2 through validation-based checkpoint selection, held-out quantitative and qualitative comparisons, and exploratory diagnostics supporting contributions C1–C3."
+    },
+    {
+      "figure": 4,
+      "file": "Fig_04_Endek_T2I.png",
+      "width": 1249,
+      "height": 1120,
+      "format": "PNG",
+      "embedded_dpi": [
+        219.9894,
+        219.9894
+      ],
+      "bytes": 462953,
+      "sha256": "27082f4d0191f29fa7a526e097ca2c6c2ece6fcd878545baf664e324b3dca361",
+      "source_part": "/word/media/image6.png",
+      "caption": "Architecture of the investigated seam-regularized Endek T2I model, incorporating frozen multilingual MiniLM text embeddings, independent generator and discriminator class embeddings and condition projectors, conditional image generation, and projection-based discrimination. The generator objective combines adversarial loss, batch-mean feature-matching loss, and an optional four-pixel opposing-border consistency regularizer. The seam weight is set to 0.5 for the proposed configuration and zero for the matched no-seam control."
+    },
+    {
+      "figure": 5,
+      "file": "Fig_05_Endek_T2I.png",
+      "width": 1209,
+      "height": 737,
+      "format": "PNG",
+      "embedded_dpi": [
+        219.9894,
+        219.9894
+      ],
+      "bytes": 314210,
+      "sha256": "89f3a76088df2d1da96c545a730c64bacc0eae2b9055f2904e0c735261acf00d",
+      "source_part": "/word/media/image7.png",
+      "caption": "Opposing-border seam regularization and boundary evaluation in Endek T2I. (a) Four-pixel opposing-border consistency loss incorporated into the generator objective, with λ = 0.5 for the proposed seam-regularized configuration and λ = 0 for the matched no-seam baseline. (b) One-pixel opposing-edge gap computed from normalized held-out generated images. (c) Exploratory multi-width boundary diagnostics at one-, four-, and eight-pixel widths to characterize the spatial extent of boundary consistency improvements. All opposing strips are compared without reflection or reversal."
+    },
+    {
+      "figure": 6,
+      "file": "Fig_06_Endek_T2I.png",
+      "width": 2274,
+      "height": 1125,
+      "format": "PNG",
+      "embedded_dpi": [
+        229.99699999999999,
+        229.99699999999999
+      ],
+      "bytes": 71218,
+      "sha256": "24e00f27a81f187af577193f92bd8034a5652f0c6469e881c57dfa0958b6d104",
+      "source_part": "/word/media/image8.png",
+      "caption": "Checkpoint-validation KID after source-aware preprocessing under the full-frame Arm A and crop-enriched Arm B protocols. This is a validation comparison, not a final held-out result."
+    },
+    {
+      "figure": 7,
+      "file": "Fig_07_Endek_T2I.png",
+      "width": 2487,
+      "height": 1624,
+      "format": "PNG",
+      "embedded_dpi": [
+        219.9894,
+        219.9894
+      ],
+      "bytes": 161398,
+      "sha256": "ebd4ff0c6caed7d8722a7032d1b440313a1e45cc3fa70010e01a1c5950fa658d",
+      "source_part": "/word/media/image9.png",
+      "caption": "Exploratory three-seed held-out model comparison showing (a) pooled FID, (b) pooled KID, (c) opposite-border gap, and (d) LPIPS diversity. Bars show mean ± sample SD across seeds, with 37 independent real references and 256 generated images per run."
+    },
+    {
+      "figure": 8,
+      "file": "Fig_08_Endek_T2I.png",
+      "width": 2487,
+      "height": 1667,
+      "format": "PNG",
+      "embedded_dpi": [
+        219.9894,
+        219.9894
+      ],
+      "bytes": 279145,
+      "sha256": "d4fad73a7e39e3e2be3f2eb23dc8a3a568915fa37cce7638d727fd88ca9ed5a4",
+      "source_part": "/word/media/image10.png",
+      "caption": "Per-seed trajectories of pooled FID, KID, opposing-border gap, and LPIPS diversity for Transformer/no-seam, adapted DF-GAN–MiniLM, and seam-regularized Endek T2I. The horizontal axis denotes training seed, not independent dataset replication."
+    },
+    {
+      "figure": 9,
+      "file": "Fig_09_Endek_T2I.png",
+      "width": 1050,
+      "height": 1537,
+      "format": "PNG",
+      "embedded_dpi": [
+        229.99699999999999,
+        229.99699999999999
+      ],
+      "bytes": 2030661,
+      "sha256": "95470800684e84c618b71d7e4525ce0cf6bf954a3d5dc95e73d95bd2c09cd8dd",
+      "source_part": "/word/media/image11.png",
+      "caption": "Actual prompt-matched generated samples at seed 42 and fixed within-class index 0 for flora, fauna, decorative, and geometric Endek motifs. Columns are Transformer/no-seam, proposed seam-regularized Endek T2I, and adapted DF-GAN–MiniLM. These are genuine saved model outputs; visual appearance is not expert-validated."
+    },
+    {
+      "figure": 10,
+      "file": "Fig_10_Endek_T2I.png",
+      "width": 1050,
+      "height": 1537,
+      "format": "PNG",
+      "embedded_dpi": [
+        229.99699999999999,
+        229.99699999999999
+      ],
+      "bytes": 2262323,
+      "sha256": "c9eafc4b905ece1e3cdf2938125337ab5f54a0ca7221f40a1724b9c8b80c29bf",
+      "source_part": "/word/media/image12.png",
+      "caption": "Two-by-two periodic tiling of the same prompt-matched seed-42 images in Fig. 9, displayed for all four motif categories and all three text-conditioned models. Tiling illustrates border transitions, while the numerical one-pixel border-gap metric is reported separately in Table VII."
+    },
+    {
+      "figure": 11,
+      "file": "Fig_11_Endek_T2I.png",
+      "width": 1100,
+      "height": 450,
+      "format": "PNG",
+      "embedded_dpi": [
+        229.99699999999999,
+        229.99699999999999
+      ],
+      "bytes": 178302,
+      "sha256": "88a52138683a32689de21b03bbf2fe74c63e094547a9d7c252cc2ecdec567052",
+      "source_part": "/word/media/image13.png",
+      "caption": "Actual TiPGAN image-conditioned training outputs for Flora, Fauna, Decorative (50,000 iterations), and Geometric (last stored visual output at 47,500; checkpoint at 48,000). These are single-reference training samples and are not text-to-image or independently held-out results."
+    },
+    {
+      "figure": 12,
+      "file": "Fig_12_Endek_T2I.png",
+      "width": 3045,
+      "height": 1205,
+      "format": "PNG",
+      "embedded_dpi": [
+        259.9944,
+        259.9944
+      ],
+      "bytes": 211772,
+      "sha256": "3592384c7c3991de77b04c438ec70e724969ef1c6d4f7a18475b436caea4c6ef",
+      "source_part": "/word/media/image14.png",
+      "caption": "Class-wise three-seed mean FID/KID versus the one-pixel opposing-border gap for the two controlled Endek T2I variants. Arrows connect the no-seam control (circle) to the seam-regularized proposed model (square); lower ordinate values indicate closer border agreement. Class-level FID/KID are exploratory because each category has only 5–15 independent real test references."
+    },
+    {
+      "figure": 13,
+      "file": "Fig_13_Endek_T2I.png",
+      "width": 2942,
+      "height": 1800,
+      "format": "PNG",
+      "embedded_dpi": [
+        259.9944,
+        259.9944
+      ],
+      "bytes": 266989,
+      "sha256": "809f39784e4f7de8d25dbb67b5b2e977e31933d042437b39ab6278824e1f007b",
+      "source_part": "/word/media/image15.png",
+      "caption": "Within-prompt LPIPS diversity for four Endek motif categories across three training seeds. Each estimate averages 40 reproducibly sampled same-prompt image pairs, with LPIPS evaluated using the AlexNet implementation. Near-zero values indicate very limited measured perceptual variation, not a mechanistic proof of mode collapse."
+    }
+  ]
+}

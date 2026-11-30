@@ -1,3 +1,5 @@
+> **Historical export (20 November 2026).** The canonical current Word artwork is [30 November V3.7 figures](../paper_IEEE_Access_V37_20261130/README.md). These historical exports are retained without changing their image files or hashes.
+
 # IEEE Access Endek T2I: Figure package (720 dpi)
 
 All 13 figures correspond to the November 20, 2026 manuscript and contain no private model checkpoints, raw datasets or source-linked prompt metadata.

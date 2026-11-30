@@ -1,3 +1,5 @@
+> **Historical snapshot:** Superseded for current contribution wording by [30 November alignment](MANUSCRIPT_ALIGNMENT_C1_C2_C3_20261130.md). C3 now denotes exploratory multi-width and prompt-responsiveness diagnostics; artifact audit is supporting evidence.
+
 # Endek T2I IEEE Access — C1–C3 / RQ1–RQ2 alignment (20 November 2026)
 
 This is a paper-aligned evidence synopsis, not a new training experiment.

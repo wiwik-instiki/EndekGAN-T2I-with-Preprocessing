@@ -4,6 +4,10 @@
 
 **Research method:** Endek T2I. Legacy experiment files named V2 denote processing versions, not a newly named scientific method. This public code-and-results release does not include the full Endek training image collection.
 
+## Current manuscript alignment (30 November 2026)
+
+The current title is *Source-Aware Crop Enrichment and Boundary Continuity–Fidelity Trade-Offs in Balinese Endek Text-to-Image Synthesis*. The [canonical 13-figure gallery](../figures/paper_IEEE_Access_V37_20261130/README.md) and [SHA-256 manifest](../figures/paper_IEEE_Access_V37_20261130/FIGURE_MANIFEST.json) match the final Word embedded artwork. RQ1 includes [six paired held-out Arm A/B evaluations](../results/Arm_A_vs_B_heldout_pooled_20261120.csv); C3 comprises [multi-width diagnostics](../results/BAND_GAP_POOLED_1_4_8_20261120.csv) and [fixed-latent prompt diagnostics](../results/PROMPT_FIXED_LATENT_SUMMARY_20261120.csv). In total, 15 held-out model–seed evaluations are reported: 6 Arm A, 6 core Arm B, 3 adapted DF-GAN. The prior nine-run comparison is the RQ2 subset. No new training or metric measurements were produced by this update.
+
 ## Exact public evidence inventory
 
 | Manuscript element | Public release | Availability boundary |
